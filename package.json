@@ -21,7 +21,7 @@
     "@fontsource-variable/noto-serif-jp": "5.3.1",
     "@fontsource-variable/noto-serif-sc": "5.3.1",
     "@fontsource-variable/noto-serif-tc": "5.3.1",
-    "astro": "7.3.8"
+    "astro": "7.4.13"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.10",
